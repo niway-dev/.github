@@ -11,6 +11,21 @@
 
 ---
 
+## ✨ New: [niway-ui](https://ui.niway.dev)
+
+**StyleX + Base UI components for React projects without Tailwind, distributed the shadcn way.**
+The shadcn CLI copies each component's source into your project, so you own the code. No runtime package, no Tailwind: accessible behaviour from Base UI and styles compiled at build time by StyleX.
+
+```sh
+bunx shadcn@latest add @niway/theme @niway/tokens @niway/button
+```
+
+28 components (dialog, select, combobox, toast, table, chart…), light and dark mode, and a second neobrutalism theme. MIT licensed.
+
+**[Docs and live demos →](https://ui.niway.dev)** · **[Source on GitHub →](https://github.com/niway-dev/niway-ui)**
+
+---
+
 ## Developer tools
 
 | | Project | What it does |
@@ -30,7 +45,7 @@
 
 | | Project | What it does |
 |---|---|---|
-| 🎨 | [**niway-ui**](https://github.com/niway-dev/niway-ui) | StyleX + Base UI components, distributed as a shadcn registry. |
+| 🎨 | [**niway-ui**](https://ui.niway.dev) | StyleX + Base UI components without Tailwind, distributed as a shadcn registry. [Source →](https://github.com/niway-dev/niway-ui) |
 | 🧱 | [**monorepo-template**](https://github.com/niway-dev/monorepo-template) | The base template we start every product from. |
 | ⚙️ | [**admin-kit**](https://github.com/niway-dev/admin-kit) | Admin panel, migrations and backend logic for waitlists, early access and feedback. |
 
