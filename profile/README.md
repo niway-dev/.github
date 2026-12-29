@@ -17,7 +17,7 @@
 The shadcn CLI copies each component's source into your project, so you own the code. No runtime package, no Tailwind: accessible behaviour from Base UI and styles compiled at build time by StyleX.
 
 ```sh
-bunx shadcn@latest add @niway/theme @niway/tokens @niway/button
+bunx shadcn@4.24.1 add @niway/theme @niway/tokens @niway/button
 ```
 
 28 components (dialog, select, combobox, toast, table, chart…), light and dark mode, and a second neobrutalism theme. MIT licensed.
